@@ -17,7 +17,7 @@ services:
       - "8091:3000"
     environment:
       - MONGODB_URI=mongodb://mongodb:27017/api-data
-      - LDAP_URI=ldap://10.0.1.4:389
+      - LDAP_URI=ldap://172.16.20.84:389
     volumes:
       - ./keys/:/usr/src/app/keys/
     depends_on:
